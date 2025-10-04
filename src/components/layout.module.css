@@ -1,0 +1,21 @@
+/* Layout.module.css */
+.layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;      /* ocupa a tela toda */
+  width: 100vw;
+  background-color: #f4f4f4;
+}
+
+.content {
+  width: 50vw;
+  height: 50vh;
+  border: 1px solid black;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-sizing: border-box;
+}
